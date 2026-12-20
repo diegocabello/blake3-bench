@@ -1,0 +1,7 @@
+bin/
+tools/
+*.o
+*.air
+*.metallib
+__pycache__/
+.DS_Store
